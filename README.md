@@ -46,10 +46,14 @@ UN Sustainable Development Goal information was incorporated through a UN API to
 
 ## Project Files
 
+- [CSR Power BI dashboard (.pbix)](CSR%20Dashboard%20with%20API.pbix)
 - [CSR Excel workbook (.xlsx)](PowerBI_Fictional_CSR_Impact_Dataset.xlsx.)
-- [CSR Power BI dashboard (.pbix)](CSR Dashboard with API.pbix)
 - [Dashboard PDF (.pdf)](CSR_Dashboard_Overview.pdf)
-- [Dashboard preview (.png)](CSR Dashboard 1.png)
+- [Dashboard preview 1 (.png)](CSR%20Dashboard%201.png)
+- [Dashboard preview 2 (.png)](CSR%20Dashboard%202.png)
+- [Dashboard preview 3 (.png)](CSR%20Dashboard%203.png)
+- [Dashboard preview 4 (.png)](CSR%20Dashboard%204.png)
+- [Dashboard preview 5 (.png)](CSR%20Dashboard%205.png)
 
 ## Project Purpose
 
